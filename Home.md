@@ -73,3 +73,18 @@ H3K4me3 peaks are epigenetic marks usually found in the TSS of genes (promoter r
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77853894-03998c00-71e7-11ea-85b9-177e45bfe05c.PNG">
 </p>
+
+### 5. Create a BED file of 200bp up/downstream TSS of genes and overlap DEGs (step 1) with the 3 sets of H3K4me3 peaks classified in the previous step (4). Show three examples in the UCSC genome browser, including RNA-seq, ChIP-seq and ATAC-seq tracks. Ideally, one example of each peak set (i.e. shared peak, peak exclusively called in brain and peak exclusively called in liver). Discuss the integration of the three datasets in the TSS of the selected cases.
+
+We chose **fibrillarin-like 1 (Fbll1)** to explore the integration of the different data for overexpressed genes in **brain** with specific H3K4me3 peaks in that tissue. RNA-seq data clearly shows that this gene is expressed in brain but not in liver. However, we see H3k4me3 peaks in both tissues, but they are wider and more constant in TSS of brain. ATAC-seq data also shows peaks of open chromatin regions in both tissues, however the signal is higher and more constant in brain, which could explain why Fbl11 gene is expressed in brain but not in liver. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77854246-6e4bc700-71e9-11ea-83bc-8894e5c06e74.PNG">
+</p>
+
+Apolipoprotein A-I (Apoa1) was choosen as overexpressed gene in **liver** with specific methyaltion peaks in that tissue. Apoa1 is a preprotein, but the final encode protein is the major component of plasma high density lipoprotein (HDL). It's a protein related to the metabolism of cholesterol which takes part mainly in liver. In this case we can see different exons in the genes, so it is a beutiful example of how genomic and trasncriptomic data are integrated. We see RNA-seq signals located specifically in exonic regions and mainly in liver samples. H3K4me3 peaks are located around alternative transcription start sites (TSSs) in brain. Moreover, ATAC-seq peaks prove that Apoa1 gene is a region of open chromatin in liver but not in brain, which is related to active transcription. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77854603-773d9800-71eb-11ea-9f70-792874a9bb53.PNG">
+</p>
+
