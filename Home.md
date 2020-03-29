@@ -82,9 +82,14 @@ We chose **fibrillarin-like 1 (Fbll1)** to explore the integration of the differ
   <img src="https://user-images.githubusercontent.com/59956254/77854246-6e4bc700-71e9-11ea-83bc-8894e5c06e74.PNG">
 </p>
 
-Apolipoprotein A-I (Apoa1) was choosen as overexpressed gene in **liver** with specific methyaltion peaks in that tissue. Apoa1 is a preprotein, but the final encode protein is the major component of plasma high density lipoprotein (HDL). It's a protein related to the metabolism of cholesterol which takes part mainly in liver. In this case we can see different exons in the genes, so it is a beutiful example of how genomic and trasncriptomic data are integrated. We see RNA-seq signals located specifically in exonic regions and mainly in liver samples. H3K4me3 peaks are located around alternative transcription start sites (TSSs) in brain. Moreover, ATAC-seq peaks prove that Apoa1 gene is a region of open chromatin in liver but not in brain, which is related to active transcription. 
+**Apolipoprotein A-I (Apoa1)** was choosen as example of one overexpressed gene in **liver** with specific H3K4me3 peaks in that tissue. Apoa1 is a preprotein, but the final encode protein is the major component of plasma high density lipoprotein (HDL). It's a protein related to the metabolism of cholesterol which takes part mainly in liver. In this case we can see different exons in the genes, so it is a beutiful example of how genomic and trasncriptomic data are integrated. We see RNA-seq signals located specifically in exonic regions and mainly in liver samples. H3K4me3 peaks are located around alternative transcription start sites (TSSs) in brain. Moreover, ATAC-seq peaks prove that Apoa1 gene is a region of open chromatin in liver but not in brain, which is related to active transcription. 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77854603-773d9800-71eb-11ea-9f70-792874a9bb53.PNG">
 </p>
 
+**T-box brain gene 1 (Tbr1)** is a gene expressed in specific lamina in the developing and adult **brain**. This is gene is overexpressed in brain versus liver, however it shares H3K4me3 peaks with liver samples. In fact, in this case we only can appreciate differences in RNA-seq data, rather than in ChIP-seq or even ATAC-seq data, where both brain and liver gene regions seem to be open chromatin. We have to take into account that gene expression is a complex process regulated by multiple cis and trans elements, so we cannot always see a perfect correlation between epigenetic and transcriptomic data. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77855429-ab678780-71f0-11ea-90c5-5f2bc7e353e1.PNG">
+</p>
