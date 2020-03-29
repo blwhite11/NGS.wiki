@@ -17,7 +17,12 @@ Gene ontology enrichment analysis of overexpressed genes in liver versus brain:
   <img src="https://user-images.githubusercontent.com/59956254/77845834-1fcf0600-71b2-11ea-85c6-3c65f685869a.PNG">
 </p>
 
-The greater enriched pathway in liver is related to the **negative regulation of blood coagulation (hemostasis)**. Liver synthesizes coagulation factors, anticoagulants, proteins involved in fibrinolysis and the platelet production regulator, thrombopoeitin, from megakaryocytes. Indeed, chronic liver diseases, such as cirrhosis, can be accompained by an [imbalance in coagulation cascades](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6136435/#!po=6.00000)
+The liver plays a central role in all metabolic processes in the body. Thus, Gene Ontology of DEGs in liver shows enrichment in multiple metabolic pathways related to metabolism of proteins, fatty acids, sterols, among others. 
+
+The greater enriched pathway in liver is the **negative regulation of blood coagulation (hemostasis)**. Liver synthesizes coagulation factors, anticoagulants, proteins involved in fibrinolysis and the platelet production regulator, thrombopoeitin, from megakaryocytes. Indeed, chronic liver diseases, such as cirrhosis, can be accompained by an [imbalance in coagulation cascades](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6136435/#!po=6.00000)
+
+Moreover, we can see an enriched pathway related to the metabolism of fatty acids: **acylglycerol catabolism**. Acylglycerols are part of fatty acids, which can be originated in liver from [dietary or endogenous sources](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6376873/). Fatty acid catabolism is the mechanism by which the body accesses energy stored as triglycerides. Lipid endogenous stores are mobilize by breaking down triglycerides into [free fatty acids and glycerols](https://bio.libretexts.org/Courses/University_of_California_Davis/BIS_105%3A__Biomolecules_and_Metabolism_(Murphy)/Fatty_Acids/Catabolism).
+
 
 Gene ontology enrichment analysis of overexpressed genes in brain versus liver: 
 <p align="center">
