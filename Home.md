@@ -100,3 +100,10 @@ The overexpressed gene in liver with shared peaks was **Carboxypeptidase B2 (pla
   <img src="https://user-images.githubusercontent.com/59956254/77855532-5415e700-71f1-11ea-9732-b65bc6eeea00.PNG">
 </p>
 
+### 6. Show two examples of alternative first exons in the UCSC genome browser, including RNA-seq, ChIP-seq and ATAC-seq tracks. Discuss the integration of the three datasets in the TSS of the selected cases.
+
+Amyloid beta (A4) precursor protein-binding (Apbb1) is an example of a gene that encodes up to nine transcript variants due to alternative splicing events. Its sequence contains an example of differentially alternative first exon event between brain and liver. We can see that whereas the exon 2/15 of the gene is expressed in one out of the liver replicates, other exon is expressed in both brain replicates. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77855887-ba036e00-71f3-11ea-8d0a-8ec435aa9fd9.PNG">
+</p>
