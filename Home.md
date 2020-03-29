@@ -17,6 +17,8 @@ Gene ontology enrichment analysis of overexpressed genes in liver versus brain:
   <img src="https://user-images.githubusercontent.com/59956254/77845834-1fcf0600-71b2-11ea-85c6-3c65f685869a.PNG">
 </p>
 
+The greater enriched pathway in liver is related to the **negative regulation of blood coagulation (hemostasis)**. Liver synthesizes coagulation factors, anticoagulants, proteins involved in fibrinolysis and the platelet production regulator, thrombopoeitin, from megakaryocytes. Indeed, chronic liver diseases, such as cirrhosis, can be accompained by an [imbalance in coagulation cascades](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6136435/#!po=6.00000)
+
 Gene ontology enrichment analysis of overexpressed genes in brain versus liver: 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77845832-1e054280-71b2-11ea-9d2e-28f2eae01e33.PNG">
