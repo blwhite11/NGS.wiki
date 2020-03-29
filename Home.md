@@ -4,7 +4,7 @@
 
 The differential expression analysis shows 118 overexpressed genes in brain versus liver and 107 overexpressed genes in liver versus brain. Thus, we obtained 225 DEGs in total. 
 
-The heatmap shows that these differentially expressed genes allows us to differentiate between the analyzed tissues since the overexpressed genes in one of the tissues are barely expressed in the other one. 
+The heatmap shows that these differentially expressed genes allows us to differentiate between the analyzed tissues since the overexpressed genes in one of the tissues are barely expressed in the other one. Moreover, most of the overexpressed genes in either liver or brain are **protein coding genes*. 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77845512-c06ff680-71af-11ea-81dc-2045ebf1553a.PNG">
@@ -12,7 +12,7 @@ The heatmap shows that these differentially expressed genes allows us to differe
 
 ### 2. Perform gene ontology enrichment analysis of the two sets of DEGs using the command line wrapper of GOstats R package for biological processes. Plot results using any graphical representation and discuss results.
 
-Gene ontology enrichment analysis of overexpressed genes in liver versus brain: 
+* Gene ontology enrichment analysis of overexpressed genes in liver versus brain: 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77845834-1fcf0600-71b2-11ea-85c6-3c65f685869a.PNG">
 </p>
@@ -23,8 +23,9 @@ The greater enriched pathway in liver is the **negative regulation of blood coag
 
 Moreover, we can see an enriched pathway related to the metabolism of fatty acids: **acylglycerol catabolism**. Acylglycerols are part of fatty acids, which can be originated in liver from [dietary or endogenous sources](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6376873/). Fatty acid catabolism is the mechanism by which the body accesses energy stored as triglycerides. Lipid endogenous stores are mobilize by breaking down triglycerides into [free fatty acids and glycerols](https://bio.libretexts.org/Courses/University_of_California_Davis/BIS_105%3A__Biomolecules_and_Metabolism_(Murphy)/Fatty_Acids/Catabolism).
 
+Another interesting pathway is **acute-phase response**. Acute-phase response is refered to the reaction of liver to an increase of inflammatory molecules in the body (such as cytokines) in response to injury.  Liver produces acute-phase proteins (APPs) which leads to fever and amplification of the [immune response](https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-9896%28199703%29181%3A3%3C257%3A%3AAID-PATH756%3E3.0.CO%3B2-U) . 
 
-Gene ontology enrichment analysis of overexpressed genes in brain versus liver: 
+* Gene ontology enrichment analysis of overexpressed genes in brain versus liver: 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77845832-1e054280-71b2-11ea-9d2e-28f2eae01e33.PNG">
 </p>
