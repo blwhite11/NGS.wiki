@@ -18,7 +18,7 @@ The heatmap shows that these differentially expressed genes allows us to differe
   <img src="https://user-images.githubusercontent.com/59956254/77845834-1fcf0600-71b2-11ea-85c6-3c65f685869a.PNG">
 </p>
 
-The liver plays a central role in all metabolic processes in the body. Thus, Gene Ontology of DEGs in liver shows enrichment in multiple metabolic pathways related to metabolism of proteins, fatty acids, sterols, among others. 
+The liver plays a central role in all metabolic processes in the body. Thus, Gene Ontology of DEGs in liver shows enrichment in multiple metabolic pathways related to metabolism of proteins, fatty acids, sterols, among others.W We also have to take into account that we are analyzing mouse embryo samples at 12.5 days of development, period when a lot of metabolic processes are active to provide energy and molecules to the growing tissues.
 
 The greater enriched pathway in liver is the **negative regulation of blood coagulation (hemostasis)**. Liver synthesizes coagulation factors, anticoagulants, proteins involved in fibrinolysis and the platelet production regulator, thrombopoeitin, from megakaryocytes. Indeed, chronic liver diseases, such as cirrhosis, can be accompained by an [imbalance in coagulation cascades](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6136435/#!po=6.00000)
 
@@ -34,9 +34,9 @@ The rest of enriched pathways are also related to metabolism: sterol transport, 
   <img src="https://user-images.githubusercontent.com/59956254/77845832-1e054280-71b2-11ea-9d2e-28f2eae01e33.PNG">
 </p>
 
-Overexpressed genes in brain form part of two major pathways: **head development** and **positive regulation of nucleic acid-templated transcription**. 
+Overexpressed genes in brain form part of two major pathways: **head development** and **positive regulation of nucleic acid-templated transcription**. Both pathways are related to development processes. 
 
-Head development pathway includes proccesses related to the differentiaton or morphogenesis of cells and anatomical structures of the nervous system. 
+Head development pathway includes processes related to the differentiaton or morphogenesis of cells and anatomical structures of the nervous system. On the other hand, nucleic acid-templated transcription pathway involve processed needed for cell division and differentiation, characteristic processes of embryonic development. 
 
 ### 3. Analyze differential splicing using SUPPA between brain and liver for skipping exon, intron retention, mutually exclusive exon and alternative first exon. Plot top results using heatmaps. Different thresholds may be chosen for each event type.
 
