@@ -13,6 +13,7 @@ The heatmap shows that these differentially expressed genes allows us to differe
 ### 2. Perform gene ontology enrichment analysis of the two sets of DEGs using the command line wrapper of GOstats R package for biological processes. Plot results using any graphical representation and discuss results.
 
 * Gene ontology enrichment analysis of overexpressed genes in liver versus brain: 
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77845834-1fcf0600-71b2-11ea-85c6-3c65f685869a.PNG">
 </p>
@@ -23,9 +24,44 @@ The greater enriched pathway in liver is the **negative regulation of blood coag
 
 Moreover, we can see an enriched pathway related to the metabolism of fatty acids: **acylglycerol catabolism**. Acylglycerols are part of fatty acids, which can be originated in liver from [dietary or endogenous sources](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6376873/). Fatty acid catabolism is the mechanism by which the body accesses energy stored as triglycerides. Lipid endogenous stores are mobilize by breaking down triglycerides into [free fatty acids and glycerols](https://bio.libretexts.org/Courses/University_of_California_Davis/BIS_105%3A__Biomolecules_and_Metabolism_(Murphy)/Fatty_Acids/Catabolism).
 
-Another interesting pathway is **acute-phase response**. Acute-phase response is refered to the reaction of liver to an increase of inflammatory molecules in the body (such as cytokines) in response to injury.  Liver produces acute-phase proteins (APPs) which leads to fever and amplification of the [immune response](https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-9896%28199703%29181%3A3%3C257%3A%3AAID-PATH756%3E3.0.CO%3B2-U) . 
+Another interesting pathway is **acute-phase response**. Acute-phase response is refered to the reaction of liver to an increase of inflammatory molecules in the body (such as cytokines) in response to injury.  Liver produces acute-phase proteins (APPs) which leads to fever and amplification of the [immune response](https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-9896%28199703%29181%3A3%3C257%3A%3AAID-PATH756%3E3.0.CO%3B2-U). 
+
+The rest of enriched pathways are also related to metabolism: sterol transport, hyaluronan metabolism, organic substance metabolism. We can also find other pathway related to hemostasis: [plasminogen activation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6099326/). 
 
 * Gene ontology enrichment analysis of overexpressed genes in brain versus liver: 
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77845832-1e054280-71b2-11ea-9d2e-28f2eae01e33.PNG">
 </p>
+
+Overexpressed genes in brain form part of two major pathways: **head development** and **positive regulation of nucleic acid-templated transcription**. 
+
+Head development pathway includes proccesses related to the differentiaton or morphogenesis of cells and anatomical structures of the nervous system. 
+
+### 3. Analyze differential splicing using SUPPA between brain and liver for skipping exon, intron retention, mutually exclusive exon and alternative first exon. Plot top results using heatmaps. Different thresholds may be chosen for each event type.
+
+SE:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77847806-16e53100-71c0-11ea-954f-9fe98d9c04a5.PNG">
+</p>
+
+MX:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77847823-2b292e00-71c0-11ea-9b3a-b938620d218e.PNG">
+</p>
+
+RI:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77847829-39774a00-71c0-11ea-93d9-c24fc4883591.PNG">
+</p>
+
+AF: 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77847837-45630c00-71c0-11ea-8b1c-4efd5e451c0d.PNG">
+</p>
+
+
