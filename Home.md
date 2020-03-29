@@ -108,7 +108,7 @@ Amyloid beta (A4) precursor protein-binding (Apbb1) is an example of a gene that
   <img src="https://user-images.githubusercontent.com/59956254/77855887-ba036e00-71f3-11ea-8d0a-8ec435aa9fd9.PNG">
 </p>
 
-Fibronectin type III domain containing 3A (Fndc3a) also appear in our result as a differential splicing event between brain and tissue. However, we cannot visually appreciate major differences in the UCSC browser altough the proportion calculated from the TPM count could be different in the two tissues. 
+Fibronectin type III domain containing 3A (Fndc3a) also appears in our results as a differential splicing event between brain and liver. However, we cannot visually appreciate major differences in the UCSC browser altough the proportion calculated from the TPM count could be different in the two tissues. 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77856572-5af42800-71f8-11ea-9a13-862a047b7765.PNG">
