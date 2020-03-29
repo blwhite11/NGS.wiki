@@ -42,28 +42,34 @@ Head development pathway includes processes related to the differentiaton or mor
 
 We apply the same p-value threshold of 0.05 for the differential splicing analysis between brain and liver for the four alternative splicing events. However, we choose different thresholds for dPSIs values. For some events we could choose more restrictive threshold (higher ones). Higher values of dPSI imply higher proportion of transcripts supports inclusion or exclusion of particular exon. This threshold also affects the heatmap, since with higher dPSI values we can observe more pronounced differences in splicing between tissues. 
 
-* Skipping Exon (SE):
+* Skipping Exon (SE): we chose a dPSI threshold of 0.55. We can easily distinguish between brain and liver since both replicates in each tissue share similar higher values of dPSI. Thus, we have two clusters of transcripts with alternative inclusion or exclusion in one tissue or another. 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77847806-16e53100-71c0-11ea-954f-9fe98d9c04a5.PNG">
 </p>
 
-MX:
+* Mutually Exclusive Exon (MX): We had to choose a less restrictive threshold for dPSI: 0.3, since with higher ones we didn't obtain any differential splicing event in this case. Although there are some transcripts that present higher differences between samples, other transcripts have intermediate values so it is more difficult to clearly cluster differential splicing events between tissues. 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77847889-a25ec200-71c0-11ea-952e-479d16244d3f.PNG">
 </p>
 
-RI:
+* Intron retention (RI): We also chose a threshold for dPSI of 0.3. However we can still differentiate two major clusters of transcripts between tissues. However, we can see bigger differences in dPSI values between replicates of the same tissue. 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77847829-39774a00-71c0-11ea-93d9-c24fc4883591.PNG">
 </p>
 
-AF: 
+* Alternative First Exon (AF): In this case we could choose a higher dPSI value of 0.6. Thus, transcripts are clearly clustered between samples. 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77847837-45630c00-71c0-11ea-8b1c-4efd5e451c0d.PNG">
 </p>
 
+### 4. Find H3K4me3 peaks shared by brain and liver and the ones exclusively found in each tissue using the narrow peaks found in /tutorial/results using bedtools intersect. Show results using a bar plot colored by the color code used during the hands-on. Palette is available at /tutorial/palettes/palTissue.txt. Any color may be chosen for shared peaks.
 
+H3K4me3 peaks are epigenetic marks usually found in the TSS of genes (promoter regions) and are correlated to active transcription. In our case we found higher number of H3K4me3 peaks in liver than in brain but, interestingly, both tissues share a lot of peaks. Considering that we are analyzing the first days of embryo development, these results could mean that, at this stage, there are a lot of genes related to cell proliferation and tissue growth that are commonly marked in any tissue before a advanced stages of cell differentiation. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77853894-03998c00-71e7-11ea-85b9-177e45bfe05c.PNG">
+</p>
