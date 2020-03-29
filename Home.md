@@ -93,3 +93,10 @@ We chose **fibrillarin-like 1 (Fbll1)** to explore the integration of the differ
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77855429-ab678780-71f0-11ea-90c5-5f2bc7e353e1.PNG">
 </p>
+
+The overexpressed gene in liver with shared peaks was **Carboxypeptidase B2 (plasma) (Cpb2)**, a zinc-dependent metalloprotease that cleaves peptide bonds at the C-terminus of protein substrates. Indeed, RNA-seq data shows that this gene is expressed in liver but not in brain. However, as in the previous example, ChIP-seq and ATAC-seq data don't indicate major interpretable differences between the tissues. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/59956254/77855532-5415e700-71f1-11ea-9732-b65bc6eeea00.PNG">
+</p>
+
