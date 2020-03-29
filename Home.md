@@ -49,7 +49,7 @@ SE:
 MX:
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/59956254/77847823-2b292e00-71c0-11ea-9b3a-b938620d218e.PNG">
+  <img src="https://user-images.githubusercontent.com/59956254/77847889-a25ec200-71c0-11ea-952e-479d16244d3f.PNG">
 </p>
 
 RI:
