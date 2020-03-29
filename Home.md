@@ -4,7 +4,7 @@
 
 The differential expression analysis shows 118 overexpressed genes in brain versus liver and 107 overexpressed genes in liver versus brain. Thus, we obtained 225 DEGs in total. 
 
-The heatmap shows that these differentially expressed genes allows us to differentiate between the analyzed tissues since the overexpressed genes in one of the tissues are barely expressed in the other one. Moreover, most of the overexpressed genes in either liver or brain are **protein coding genes*. 
+The heatmap shows that these differentially expressed genes allows us to differentiate between the analyzed tissues since the overexpressed genes in one of the tissues are barely expressed in the other one. Moreover, most of the overexpressed genes in either liver or brain are **protein coding genes**. 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77845512-c06ff680-71af-11ea-81dc-2045ebf1553a.PNG">
@@ -40,7 +40,9 @@ Head development pathway includes processes related to the differentiaton or mor
 
 ### 3. Analyze differential splicing using SUPPA between brain and liver for skipping exon, intron retention, mutually exclusive exon and alternative first exon. Plot top results using heatmaps. Different thresholds may be chosen for each event type.
 
-SE:
+We apply the same p-value threshold of 0.05 for the differential splicing analysis between brain and liver for the four alternative splicing events. However, we choose different thresholds for dPSIs values. For some events we could choose more restrictive threshold (higher ones). Higher values of dPSI imply higher proportion of transcripts supports inclusion or exclusion of particular exon. This threshold also affects the heatmap, since with higher dPSI values we can observe more pronounced differences in splicing between tissues. 
+
+* Skipping Exon (SE):
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/59956254/77847806-16e53100-71c0-11ea-954f-9fe98d9c04a5.PNG">
